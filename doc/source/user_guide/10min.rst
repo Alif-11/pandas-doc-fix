@@ -464,6 +464,17 @@ code snippet below. See more at :ref:`Vectorized String Methods
 Merge
 -----
 
+This section covers methods and ways to combine together different collections of 
+data in Pandas. The two main types are Concat and Merge (labelled Join below). The 
+following code shows an example of a :func:`merge` function call.
+
+.. ipython:: python
+
+   s1 = pd.Series(np.random.randint(0, 7, size=10), name="number_of_apples")
+   s2 = pd.Series(np.random.randint(0, 7, size=10), name="number_of_apples")
+
+   print(pd.merge(s1,s2))
+
 Concat
 ~~~~~~
 
